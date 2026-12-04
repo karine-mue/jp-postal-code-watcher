@@ -1,9 +1,9 @@
 {
   "source_url": "https://www.post.japanpost.jp/service/search/zipcode/download/utf/zip/utf_ken_all.zip",
-  "data_as_of": "2026-10-30",
-  "fetched_on": "2026-11-15",
-  "rows": 124527,
-  "sha256": "33a3a1e14a69778282cfb22c17ba0b5f888669d091ada93e1ba960f259f6b2d5",
+  "data_as_of": "2026-12-04",
+  "fetched_on": "2026-12-04",
+  "rows": 124531,
+  "sha256": "b2e2ebc544e91e3779d9bffdba39a676035374afe9588d98c3d48ff9dd801a29",
   "file": "snapshot/part-001.csv ... part-007.csv",
   "storage": "plain CSV split into 20000-line parts (sha256 is of the full uncompressed CSV)"
 }
