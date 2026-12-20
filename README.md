@@ -55,4 +55,4 @@ python3 test_real_data.py   # 実ファイルでの統合テスト（data/ に�
 
 ## ライセンス
 
-MIT
+MITNC-1.0 (MIT + NO CLAUDE)
